@@ -4,7 +4,7 @@ services:
     runtime: docker
     plan: free
     region: singapore
-    dockerContext: ./Server/GuMu.Api
+    dockerContext: .
     dockerfilePath: ./Dockerfile
     healthCheckPath: /health
     envVars:
