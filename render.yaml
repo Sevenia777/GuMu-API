@@ -1,0 +1,32 @@
+services:
+  - type: web
+    name: gumu-api
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerContext: ./Server/GuMu.Api
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: MONGO_CONNECTION_STRING
+        sync: false
+      - key: Mongo__DatabaseName
+        value: GuMu
+      - key: Mongo__UsersCollectionName
+        value: users
+      - key: JWT_KEY
+        generateValue: true
+      - key: Jwt__Issuer
+        value: GuMu.Api
+      - key: Jwt__Audience
+        value: GuMu.Unity
+      - key: Jwt__ExpirationMinutes
+        value: 720
+      - key: Bootstrap__AdminUsername
+        sync: false
+      - key: Bootstrap__AdminPassword
+        sync: false
+      - key: Bootstrap__VipUsername
+        sync: false
+      - key: Bootstrap__VipPassword
+        sync: false

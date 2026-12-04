@@ -1,0 +1,19 @@
+{
+  "Mongo": {
+    "ConnectionString": "mongodb+srv://USER:PASSWORD@cluster0.xxxxx.mongodb.net/?retryWrites=true&w=majority",
+    "DatabaseName": "GuMu",
+    "UsersCollectionName": "users"
+  },
+  "Jwt": {
+    "Issuer": "GuMu.Api",
+    "Audience": "GuMu.Unity",
+    "Key": "replace-with-at-least-32-random-characters",
+    "ExpirationMinutes": 720
+  },
+  "Bootstrap": {
+    "AdminUsername": "gumu_admin",
+    "AdminPassword": "GumuAdmin123",
+    "VipUsername": "gumu_vip",
+    "VipPassword": "GumuVip123"
+  }
+}
